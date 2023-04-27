@@ -1,1 +1,1 @@
-DLT (direct linear transpose) 算法
+DLT (direct linear transform) 算法
